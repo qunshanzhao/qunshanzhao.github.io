@@ -13,6 +13,7 @@ nav_order: 7
 
 - [Programming Tools for Urban Analytics](https://www.gla.ac.uk/coursecatalogue/course/?code=URBAN5123) — course convener, Spring, 2019–now (course materials on [GitHub](https://github.com/qszhao/PTUA2026))
 - [Advanced Topics for Urban Analytics](https://www.gla.ac.uk/coursecatalogue/course/?code=URBAN5160) — course contributor, 2026–now (course materials on [GitHub](https://github.com/qszhao/ATUA2026))
+- [Quantitative Methods in the Social Sciences](https://www.gla.ac.uk/coursecatalogue/course/?code=PUBPOL3010) — undergraduate Honours course across the School of Social & Political Sciences; course convener and tutor, Fall, 2026–now
 
 **Past**
 
