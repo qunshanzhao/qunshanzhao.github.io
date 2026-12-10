@@ -25,6 +25,10 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
   the change on the live URL with curl/grep. The CDN caches ~10 minutes and
   **ignores query strings**, so `?x=1` cache-busting does not work.
 - A green run for the *previous* commit is a classic false positive — match the SHA.
+- The workflow pins `runs-on: ubuntu-24.04`: on 10 Dec 2026 `ubuntu-latest` became
+  ubuntu-26.04, where Ruby 3.3.5 is not built, and "Setup Ruby" failed on a
+  content-only push. If "Setup Ruby" fails again, check the runner image first; to
+  move to a newer image, bump `ruby-version` in the same change.
 - The owner has authorised pushing straight to `main` to go live — no PR and no
   confirmation question needed (26 Jul 2026). Still verify the deploy afterwards.
 
@@ -40,6 +44,22 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
 | Impact | `_pages/impact.md` | case-study cards + "📄 Policy documents" callouts; covers in `assets/img/impact/` |
 | News | `_news/*.md` | `inline: true` = one-liner; with `title:` + `inline: false` = own page |
 | Opportunities | `_pages/opportunities.md` | **always bump the `*Update: DD/MM/YYYY*` line when editing this page** |
+
+## Updating publications
+
+- Source of truth is Enlighten (it also drives the owner's UofG staff page). Export:
+  `https://eprints.gla.ac.uk/cgi/exportview/author/50844/BibTeX/50844.bib` — diff its
+  `enlighten<id>` keys against `_bibliography/papers.bib`.
+- New entries: copy from the export, **drop the `note` field** (funding
+  acknowledgements), keep `abstract`/`keywords`; add `corresponding = {true}` /
+  `firstauthor = {true}` per the CV (`Zhao, Q.*` = corresponding author).
+- Also diff existing entries for `year/volume/number/pages/month` — online-first
+  papers gain issue details later; confirm against Crossref
+  (`https://api.crossref.org/works/<doi>`) before changing a year.
+- **File order is the display order within a year** (`_config.yml` sets no
+  `sort_by`): keep entries newest-first, as the export does.
+- Conference items stay `@misc` as exported; the GIScience 2023 edited volume is
+  deliberately `@book` — do not revert it to the export's type.
 
 ## People & photos conventions
 
