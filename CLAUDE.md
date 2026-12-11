@@ -122,6 +122,13 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
   funder, publisher). If a link can't be verified, leave the text unlinked.
 - Never invent URLs. Never guess grant amounts, dates, or titles — check the CV
   (`assets/pdf/Qunshan_Zhao_CV.pdf`) or ask the owner.
+- **Impact claims need direct evidence** (owner, 11 Dec 2026). On the Impact page a
+  policy document counts only if it names the work — the project or partner, ideally
+  the University of Glasgow. Quote it verbatim with the page number and a link (PDF
+  pages via `#page=N`). A document that only uses a derived policy name (e.g.
+  Southwark's "hot homes" action, pilot or programme) or is merely on the same topic
+  is not evidence — leave it out. Check each quotation character-for-character
+  against the source before publishing.
 - Currency amounts are deliberately omitted from the Major funded projects list
   (owner preference). Project display names are short (e.g. "ColdHome",
   "Building Decarbonisation", "Human Mobility in Greenspace").
