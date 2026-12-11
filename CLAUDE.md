@@ -113,6 +113,11 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
   normally (`viewSelectedDocument.asp?c=…` returns the PDF). To read a council
   strategy as text, find its committee version there: PDFs on `www.glasgow.gov.uk`
   open in the Browser pane but cannot be text-searched.
+- The DOI of the US Fifth National Climate Assessment chapters
+  (`10.7930/NCA5.2023.CH12`) redirects to `nca2023.globalchange.gov`, which no
+  longer resolves — link the chapter PDF on `toolkit.climate.gov` instead.
+  `scotsman.com` (403) and `gtr.ukri.org/projects?ref=…` (202, script-rendered)
+  do not answer curl properly but load in a browser.
 - UBDC project pages live at `/research-theme/<theme>/<slug>`; old
   `/research/research-projects/...` URLs soft-redirect to a listing page.
 - LinkedIn profile photos: a public profile's `og:image` is fetchable server-side
@@ -143,6 +148,13 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
   number, same sentence, or an explicit cross-reference — and quoted verbatim; the
   trail says that these documents do not cite the study; and the stage reached is
   reported honestly (pilot scheduled, funding not yet approved, and so on).
+- **The other Impact sections** (owner, 11 Dec 2026: "能确定来源的就改一下
+  没有公开来源的就先跳过"). Where a public source contradicts the page, correct the
+  page to what the source says; add third-party evidence once it is verified; leave
+  statements that have no public source exactly as they are — not deleted, not
+  reworded — until the owner rules on them one by one. The item-by-item check is in
+  `../impact-evidence-check-other-cases.md` (outside the repo; section 八 lists what
+  was applied and what is still open).
 - Currency amounts are deliberately omitted from the Major funded projects list
   (owner preference). Project display names are short (e.g. "ColdHome",
   "Building Decarbonisation", "Human Mobility in Greenspace").
