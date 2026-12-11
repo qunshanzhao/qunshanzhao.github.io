@@ -108,6 +108,11 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
 - `glasgow.gov.uk`, `local.gov.uk`, `royalsociety.org`, `thebritishacademy.ac.uk`
   block curl (403/timeout) — verify those links in a real browser before declaring
   them dead. The Royal Society publishes **no per-project pages**.
+- Glasgow City Council committee papers are on a different host,
+  `onlineservices.glasgow.gov.uk/councillorsandcommittees/`, which answers curl
+  normally (`viewSelectedDocument.asp?c=…` returns the PDF). To read a council
+  strategy as text, find its committee version there: PDFs on `www.glasgow.gov.uk`
+  open in the Browser pane but cannot be text-searched.
 - UBDC project pages live at `/research-theme/<theme>/<slug>`; old
   `/research/research-projects/...` URLs soft-redirect to a listing page.
 - LinkedIn profile photos: a public profile's `og:image` is fetchable server-side
@@ -129,6 +134,15 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
   Southwark's "hot homes" action, pilot or programme) or is merely on the same topic
   is not evidence — leave it out. Check each quotation character-for-character
   against the source before publishing.
+- **What a named action became.** The owner asked (11 Dec 2026) to trace what
+  Southwark eventually did on indoor overheating after the study, so the page can
+  show concrete policy moving forward from the earliest work. How that is applied
+  here is Claude's reading, not the owner's wording: such later documents go in a
+  separate trail after the evidence (Hot Homes: "What the council did next"), never
+  as attribution; each link in the trail must itself be documented — same action
+  number, same sentence, or an explicit cross-reference — and quoted verbatim; the
+  trail says that these documents do not cite the study; and the stage reached is
+  reported honestly (pilot scheduled, funding not yet approved, and so on).
 - Currency amounts are deliberately omitted from the Major funded projects list
   (owner preference). Project display names are short (e.g. "ColdHome",
   "Building Decarbonisation", "Human Mobility in Greenspace").
