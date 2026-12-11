@@ -108,6 +108,12 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
 - `glasgow.gov.uk`, `local.gov.uk`, `royalsociety.org`, `thebritishacademy.ac.uk`
   block curl (403/timeout) — verify those links in a real browser before declaring
   them dead. The Royal Society publishes **no per-project pages**.
+- A 404 at an old address does not mean a page is gone — search the site for its
+  title before linking an archived copy. Southwark Council's February 2024 press
+  release moved to `/news/2024/ps1-million-funding-combat-flooding-and-overheating-southwark`
+  (the owner found it, 11 Dec 2026). The Glasgow Chamber of Commerce LEZ article
+  really is gone (the Chamber's own pages still link to the dead address), so the
+  Impact page keeps its archived copy.
 - Glasgow City Council committee papers are on a different host,
   `onlineservices.glasgow.gov.uk/councillorsandcommittees/`, which answers curl
   normally (`viewSelectedDocument.asp?c=…` returns the PDF). To read a council
