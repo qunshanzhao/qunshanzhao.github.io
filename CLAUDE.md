@@ -161,6 +161,16 @@ Push to `main` → GitHub Actions **"Deploy site"** workflow (Jekyll build + pur
   reworded — until the owner rules on them one by one. The item-by-item check is in
   `../impact-evidence-check-other-cases.md` (outside the repo; section 八 lists what
   was applied and what is still open).
+- **Media coverage is a looser bar** (owner, 14 Dec 2026: "只提到 tbij 的也可以加一下
+  只要是讲的我们做的 hot home project 就可以"). In the Hot Homes "Media and data"
+  list, any verified item about the project counts, even if it credits only TBIJ.
+  The list has five groups: TBIJ's reporting / News / Other organisations /
+  Universities and funder / Data.
+  - Claude's practice, not the owner's wording: link the original rather than a
+    copy, and say when a page republishes a University release.
+  - Everything found so far, including what was left out and why, is in
+    `../hot-homes-news-check.md`.
+  - Policy evidence still needs the stricter rule above.
 - Currency amounts are deliberately omitted from the Major funded projects list
   (owner preference). Project display names are short (e.g. "ColdHome",
   "Building Decarbonisation", "Human Mobility in Greenspace").
